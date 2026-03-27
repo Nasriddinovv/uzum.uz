@@ -1,0 +1,1135 @@
+<!-- Example: Responsive header/navbar/footer using Tailwind CSS -->
+<!DOCTYPE html>
+<html lang="en">    
+<header>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>1-dars</title>
+        <link rel="stylesheet" href="./src/output.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    </head>
+
+    <body>
+        <header>
+
+            <div class="top-navbar w-full mx-auto h-8 bg-gray-100">
+
+                <div class="navbar-content w-4/5 m-auto flex justify-between items-center h-8 ">
+
+                    <div class="Chap flex items-center gap-2">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <select name="" id="" class="border-none outline-none bg-gray-100 cursor-pointer">
+                            <option value="">Qo`qon</option>
+                            <option value="">Toshkent</option>
+                            <option value="">Farg`ona</option>
+                            <option value="">Yaypan</option>
+                            <option value="">Samarqand</option>
+                            <option value="">Andijon</option>
+                        </select>
+                        <a href="#">Topshirish punktlari</a>
+                    </div>
+
+                    <div class="O`ng flex items-center gap-2">
+                        <ul class="flex items-center gap-4">
+                            <li><a href="#">Topshirish punktini ochish</a></li>
+                            <li><a href="#">Savol-javob</a></li>
+                            <li><a href="#">Buyurtmalarim</a></li>
+                        </ul>
+                        <img src="./assest/uzbekistan.png" alt="">
+                        <select name="" id="" class="border-none outline-none bg-gray-100 cursor-pointer">
+                            <option value="">O`zbekcha</option>
+                            <option value="">RU</option>
+                        </select>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <nav class="w-full bg-white shadow-md">
+                <div class="w-4/5 m-auto flex justify-between items-center h-20">
+                    <div class="flex items-center gap-6">
+
+                        <svg data-v-b4904ad2="" width="200" height="" viewBox="0 0 215 32" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" alt="Uzum" class="ui-icon  logo">
+                            <rect width="31.9764" height="31.9764" rx="15.9882" fill="#FFFF00"></rect>
+                            <path
+                                d="M3.75192 14.7933C3.27969 12.1152 3.04358 10.7761 3.38441 9.66131C3.68421 8.68069 4.28676 7.82017 5.1057 7.20306C6.0367 6.50149 7.37576 6.26538 10.0539 5.79316L18.144 4.36665C20.8221 3.89442 22.1612 3.65831 23.276 3.99914C24.2566 4.29894 25.1171 4.90149 25.7342 5.72043C26.4358 6.65143 26.6719 7.99049 27.1441 10.6686L28.2537 16.9611C28.7259 19.6393 28.962 20.9783 28.6212 22.0931C28.3214 23.0737 27.7188 23.9343 26.8999 24.5514C25.9689 25.2529 24.6298 25.489 21.9517 25.9613L13.8616 27.3878C11.1835 27.86 9.84441 28.0961 8.72961 27.7553C7.749 27.4555 6.88847 26.8529 6.27136 26.034C5.5698 25.103 5.33368 23.7639 4.86146 21.0858L3.75192 14.7933Z"
+                                fill="#7000FF"></path>
+                            <path
+                                d="M20.5487 11.0839C21.0311 11.1901 21.4979 11.2808 21.9559 11.398C22.4426 11.5219 22.9249 11.6724 23.4072 11.8073C23.4758 11.8272 23.5024 11.8538 23.5024 11.9312C23.5001 13.4379 23.5156 14.9468 23.4957 16.4535C23.4736 18.073 22.9625 19.5376 21.978 20.8252C20.8806 22.2611 19.4447 23.1859 17.6881 23.6063C16.9956 23.7722 16.2898 23.8275 15.5796 23.7855C13.8915 23.6859 12.3959 23.0908 11.1171 21.9868C9.79849 20.8518 8.96661 19.4226 8.63253 17.7101C8.5374 17.2234 8.49979 16.73 8.49979 16.2344C8.49757 14.8074 8.49979 13.3826 8.49536 11.9556C8.49536 11.8604 8.52634 11.8272 8.61262 11.8007C9.533 11.5064 10.4711 11.2741 11.4202 11.1016C11.4291 11.0993 11.4379 11.1016 11.46 11.0993C11.46 11.137 11.46 11.1746 11.46 11.21C11.46 12.9998 11.4534 14.7919 11.4645 16.5818C11.4711 17.4845 11.5928 18.3761 11.9003 19.2323C12.1437 19.9115 12.5043 20.5177 13.0419 21.0089C13.5464 21.4669 14.1371 21.7567 14.7986 21.8983C15.7345 22.0996 16.6681 22.0841 17.5863 21.7943C18.6704 21.4536 19.4226 20.7323 19.9049 19.7168C20.1638 19.1748 20.3187 18.5995 20.416 18.0088C20.5244 17.3517 20.551 16.688 20.551 16.0242C20.551 14.4269 20.551 12.8273 20.551 11.2299C20.5487 11.1878 20.5487 11.148 20.5487 11.0839Z"
+                                fill="white"></path>
+                            <path
+                                d="M17.3163 14.4027C16.4335 14.4027 15.5596 14.4027 14.6813 14.4027C14.6813 12.3452 14.6813 10.2898 14.6813 8.23665C14.9556 8.15036 16.7942 8.14372 17.3163 8.23001C17.3163 10.2876 17.3163 12.3452 17.3163 14.4027Z"
+                                fill="white"></path>
+                            <path
+                                d="M20.5487 11.0839C21.0311 11.1901 21.4979 11.2808 21.9559 11.398C22.4426 11.5219 22.9249 11.6724 23.4072 11.8073C23.4758 11.8272 23.5024 11.8538 23.5024 11.9312C23.5001 13.4379 23.5156 14.9468 23.4957 16.4535C23.4736 18.073 22.9625 19.5376 21.978 20.8252C20.8806 22.2611 19.4447 23.1859 17.6881 23.6063C16.9956 23.7722 16.2898 23.8275 15.5796 23.7855C13.8915 23.6859 12.3959 23.0908 11.1171 21.9868C9.79849 20.8518 8.96661 19.4226 8.63253 17.7101C8.5374 17.2234 8.49979 16.73 8.49979 16.2344C8.49757 14.8074 8.49979 13.3826 8.49536 11.9556C8.49536 11.8604 8.52634 11.8272 8.61262 11.8007C9.533 11.5064 10.4711 11.2741 11.4202 11.1016C11.4291 11.0993 11.4379 11.1016 11.46 11.0993C11.46 11.137 11.46 11.1746 11.46 11.21C11.46 12.9998 11.4534 14.7919 11.4645 16.5818C11.4711 17.4845 11.5928 18.3761 11.9003 19.2323C12.1437 19.9115 12.5043 20.5177 13.0419 21.0089C13.5464 21.4669 14.1371 21.7567 14.7986 21.8983C15.7345 22.0996 16.6681 22.0841 17.5863 21.7943C18.6704 21.4536 19.4226 20.7323 19.9049 19.7168C20.1638 19.1748 20.3187 18.5995 20.416 18.0088C20.5244 17.3517 20.551 16.688 20.551 16.0242C20.551 14.4269 20.551 12.8273 20.551 11.2299C20.5487 11.1878 20.5487 11.148 20.5487 11.0839Z"
+                                fill="white"></path>
+                            <path
+                                d="M17.3163 14.4027C16.4335 14.4027 15.5596 14.4027 14.6813 14.4027C14.6813 12.3452 14.6813 10.2898 14.6813 8.23665C14.9556 8.15036 16.7942 8.14372 17.3163 8.23001C17.3163 10.2876 17.3163 12.3452 17.3163 14.4027Z"
+                                fill="white"></path>
+                            <path
+                                d="M20.5487 11.0839C21.0311 11.1901 21.4979 11.2808 21.9559 11.398C22.4426 11.5219 22.9249 11.6724 23.4072 11.8073C23.4758 11.8272 23.5024 11.8538 23.5024 11.9312C23.5001 13.4379 23.5156 14.9468 23.4957 16.4535C23.4736 18.073 22.9625 19.5376 21.978 20.8252C20.8806 22.2611 19.4447 23.1859 17.6881 23.6063C16.9956 23.7722 16.2898 23.8275 15.5796 23.7855C13.8915 23.6859 12.3959 23.0908 11.1171 21.9868C9.79849 20.8518 8.96661 19.4226 8.63253 17.7101C8.5374 17.2234 8.49979 16.73 8.49979 16.2344C8.49757 14.8074 8.49979 13.3826 8.49536 11.9556C8.49536 11.8604 8.52634 11.8272 8.61262 11.8007C9.533 11.5064 10.4711 11.2741 11.4202 11.1016C11.4291 11.0993 11.4379 11.1016 11.46 11.0993C11.46 11.137 11.46 11.1746 11.46 11.21C11.46 12.9998 11.4534 14.7919 11.4645 16.5818C11.4711 17.4845 11.5928 18.3761 11.9003 19.2323C12.1437 19.9115 12.5043 20.5177 13.0419 21.0089C13.5464 21.4669 14.1371 21.7567 14.7986 21.8983C15.7345 22.0996 16.6681 22.0841 17.5863 21.7943C18.6704 21.4536 19.4226 20.7323 19.9049 19.7168C20.1638 19.1748 20.3187 18.5995 20.416 18.0088C20.5244 17.3517 20.551 16.688 20.551 16.0242C20.551 14.4269 20.551 12.8273 20.551 11.2299C20.5487 11.1878 20.5487 11.148 20.5487 11.0839Z"
+                                fill="white"></path>
+                            <path
+                                d="M17.3163 14.4027C16.4335 14.4027 15.5596 14.4027 14.6813 14.4027C14.6813 12.3452 14.6813 10.2898 14.6813 8.23665C14.9556 8.15036 16.7942 8.14372 17.3163 8.23001C17.3163 10.2876 17.3163 12.3452 17.3163 14.4027Z"
+                                fill="white"></path>
+                            <path
+                                d="M20.5487 11.0839C21.0311 11.1901 21.4979 11.2808 21.9559 11.398C22.4426 11.5219 22.9249 11.6724 23.4072 11.8073C23.4758 11.8272 23.5024 11.8538 23.5024 11.9312C23.5001 13.4379 23.5156 14.9468 23.4957 16.4535C23.4736 18.073 22.9625 19.5376 21.978 20.8252C20.8806 22.2611 19.4447 23.1859 17.6881 23.6063C16.9956 23.7722 16.2898 23.8275 15.5796 23.7855C13.8915 23.6859 12.3959 23.0908 11.1171 21.9868C9.79849 20.8518 8.96661 19.4226 8.63253 17.7101C8.5374 17.2234 8.49979 16.73 8.49979 16.2344C8.49757 14.8074 8.49979 13.3826 8.49536 11.9556C8.49536 11.8604 8.52634 11.8272 8.61262 11.8007C9.533 11.5064 10.4711 11.2741 11.4202 11.1016C11.4291 11.0993 11.4379 11.1016 11.46 11.0993C11.46 11.137 11.46 11.1746 11.46 11.21C11.46 12.9998 11.4534 14.7919 11.4645 16.5818C11.4711 17.4845 11.5928 18.3761 11.9003 19.2323C12.1437 19.9115 12.5043 20.5177 13.0419 21.0089C13.5464 21.4669 14.1371 21.7567 14.7986 21.8983C15.7345 22.0996 16.6681 22.0841 17.5863 21.7943C18.6704 21.4536 19.4226 20.7323 19.9049 19.7168C20.1638 19.1748 20.3187 18.5995 20.416 18.0088C20.5244 17.3517 20.551 16.688 20.551 16.0242C20.551 14.4269 20.551 12.8273 20.551 11.2299C20.5487 11.1878 20.5487 11.148 20.5487 11.0839Z"
+                                fill="white"></path>
+                            <path
+                                d="M17.3163 14.4027C16.4335 14.4027 15.5596 14.4027 14.6813 14.4027C14.6813 12.3452 14.6813 10.2898 14.6813 8.23665C14.9556 8.15036 16.7942 8.14372 17.3163 8.23001C17.3163 10.2876 17.3163 12.3452 17.3163 14.4027Z"
+                                fill="white"></path>
+                            <path
+                                d="M136.192 9.43597C133.804 9.43597 132 10.4097 131.101 11.8772C130.195 10.4097 128.22 9.43597 126.161 9.43597C122.114 9.43597 120.049 11.9938 120.049 15.1688V22.7806H123.829V15.7037C123.829 14.1951 124.631 12.851 126.456 12.851C128.288 12.851 129.235 14.1333 129.235 15.6488V22.7806H133.029V15.6488C133.029 14.1265 133.921 12.851 135.739 12.851C137.571 12.851 138.421 14.1951 138.421 15.7037V22.7806H142.202V15.1688C142.195 11.9938 140.246 9.43597 136.192 9.43597Z"
+                                fill="#7000FF"></path>
+                            <path
+                                d="M159.051 18.1861V9.6897H155.312L155.34 11.7538C154.523 10.54 153.096 9.43597 150.558 9.43597C146.194 9.43597 143.951 12.8236 143.951 16.2249C143.869 19.6673 146.407 23.0892 150.373 23.0892C152.472 23.0892 154.393 22.1566 155.312 20.5177C155.683 21.6011 156.623 22.7875 158.571 22.7875H160.732V19.6125H160.128C159.374 19.6125 159.051 19.3313 159.051 18.1861ZM151.347 19.8113C149.199 19.8113 147.594 18.3301 147.594 16.2523C147.594 14.2019 149.199 12.7481 151.347 12.7481C153.563 12.7481 155.168 14.2019 155.168 16.2523C155.168 18.3301 153.563 19.8113 151.347 19.8113Z"
+                                fill="#7000FF"></path>
+                            <path
+                                d="M163.14 14.1539V22.7806H166.92V16.9929C166.92 14.7505 168.546 13.3104 170.618 13.3104H173.088V9.41537H171.236C168.951 9.41537 167.284 11.3629 166.92 12.4944V12.0966V9.68282H163.14V14.1539Z"
+                                fill="#7000FF"></path>
+                            <path
+                                d="M175.325 22.7806H179.105V16.3688L184.978 22.7806H189.437L183.352 16.0534L188.971 9.68967H184.525L179.105 15.8271V5.6369H175.325V22.7806Z"
+                                fill="#7000FF"></path>
+                            <path
+                                d="M193.862 17.2604C193.862 18.7004 194.61 20.1542 197.025 20.1542C199.241 20.1542 199.563 18.8239 199.563 18.8239H203.714C203.714 18.8239 203.33 23.0892 197.025 23.0892C192.634 23.0892 189.883 20.6342 189.883 16.2523C189.883 11.8635 192.634 9.43597 196.984 9.43597C201.272 9.43597 204.037 11.8635 204.037 16.2523C204.037 16.7323 203.954 17.2672 203.954 17.2672H193.862V17.2604ZM193.91 14.9562H199.996C199.996 13.8865 199.378 12.371 196.977 12.371C194.61 12.371 193.91 13.8933 193.91 14.9562Z"
+                                fill="#7000FF"></path>
+                            <path
+                                d="M212.661 19.4959C211.364 19.4959 210.897 18.9198 210.897 17.0957V12.4807H214.993V9.44281H210.897V6.83011H208.853L205.21 10.3137V12.4875H207.117V17.5963C207.117 21.2651 208.908 22.808 212.661 22.808H215V19.5027H212.661V19.4959Z"
+                                fill="#7000FF"></path>
+                            <path
+                                d="M83.6802 16.4854C83.6802 18.5564 82.507 19.5164 80.7644 19.5164C79.0218 19.5164 77.8898 18.577 77.8898 16.4854V9.64166H74.1301V16.6157C74.1301 21.1622 77.9309 22.9383 80.7918 22.9383C83.6527 22.9383 87.4604 21.1554 87.4604 16.6157V9.64166H83.7007L83.6802 16.4854Z"
+                                fill="#7000FF"></path>
+                            <path
+                                d="M70.9468 12.8167V9.64166H58.728V12.8167H65.966L58.4398 19.5233V22.6983H71.4133V19.5233H63.4344L70.9468 12.8167Z"
+                                fill="#7000FF"></path>
+                            <path
+                                d="M106.286 9.39484C103.905 9.39484 102.108 10.3617 101.216 11.8361C100.31 10.3617 98.3414 9.39484 96.2969 9.39484C92.2766 9.39484 90.1841 11.9527 90.1841 15.1208V22.6983H93.9437V15.6489C93.9437 14.1334 94.7395 12.803 96.5645 12.803C96.935 12.7824 97.3054 12.8373 97.6553 12.9676C98.0052 13.0979 98.3208 13.3036 98.5815 13.571C98.8422 13.8316 99.048 14.1539 99.1784 14.5037C99.3088 14.8534 99.3636 15.2237 99.3431 15.594V22.6983H103.103V15.594C103.103 14.0785 103.995 12.803 105.799 12.803C107.603 12.803 108.475 14.1334 108.475 15.6489V22.6983H112.234V15.1277C112.234 11.9664 110.293 9.40169 106.252 9.40169L106.286 9.39484Z"
+                                fill="#7000FF"></path>
+                            <path
+                                d="M52.1966 16.4854C52.1966 18.5564 51.0235 19.5164 49.2946 19.5164C47.5657 19.5164 46.4062 18.577 46.4062 16.4854V9.64166H42.6466V16.6157C42.6466 21.1622 46.4337 22.9383 49.3083 22.9383C52.1829 22.9383 55.9631 21.1554 55.9631 16.6157V9.64166H52.2035L52.1966 16.4854Z"
+                                fill="#7000FF"></path>
+                        </svg>
+
+                        <a href="#"
+                            class="flex items-center gap-2 px-4 py-2 bg-fuchsia-100 text-fuchsia-700 rounded-lg font-semibold">
+                            <i class="fa-solid fa-bars"></i>
+                            Catalog
+                        </a>
+                        <div class="relative w-96">
+                            <input type="text"
+                                class="w-full h-10 border border-gray-300 rounded-full pl-4 pr-10 focus:outline-none focus:border-blue-500"
+                                placeholder="Mahsulotlar va turkumlar izlash">
+                            <i
+                                class="fa-solid fa-magnifying-glass absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-8">
+                        <a href="#" class="flex items-center gap-2 text-gray-700 hover:text-fuchsia-700">
+                            <i class="fa-regular fa-user text-xl"></i>
+                            Kirish
+                        </a>
+                        <a href="#" class="flex items-center gap-2 text-gray-700 hover:text-fuchsia-700">
+                            <i class="fa-regular fa-heart text-xl"></i>
+                            Saralangan
+                        </a>
+                        <a href="#" class="flex items-center gap-2 text-gray-700 hover:text-fuchsia-700">
+                            <i class="fa-solid fa-bag-shopping text-xl"></i>
+                            Savat
+                        </a>
+                    </div>
+                </div>
+            </nav>
+
+
+            <div class="footer-navbar  bg-white w-full h-8">
+                <div class="footer-navbar-content w-5/6  m-auto flex items-center gap-6 py-2 px-4 bg-white  h-8"
+                    style="font-size: 0.95rem;">
+                    <a href="#"
+                        class="flex items-center gap-2 font-semibold text-gray-700 hover:text-fuchsia-700 text-sm">
+                        <span class="inline-block w-7 h-7 rounded-lg bg-fuchsia-600 flex items-center justify-center">
+                            <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+                        </span>
+                        Hafta tovarlari
+                    </a>
+                    <a href="#"
+                        class="flex items-center gap-2 font-semibold text-gray-700 hover:text-fuchsia-700 text-sm">
+                        <span
+                            class="inline-block w-7 h-7 rounded-lg bg-amber-100 flex items-center justify-center text-xs">🧸</span>
+                        Onalar va bolalar uchun
+                    </a>
+                    <a href="#"
+                        class="flex items-center gap-2 font-semibold text-gray-700 hover:text-fuchsia-700 text-sm">
+                        <span class="inline-block w-7 h-7 rounded-lg bg-blue-100 flex items-center justify-center">
+                            <img src="./assest/new-collection.png" alt="Yangi" class="w-5 h-5 rounded-full">
+                        </span>
+                        Yangi kolleksiya
+                    </a>
+                    <a href="#" class="text-gray-500 hover:text-fuchsia-700 text-sm">Electronics</a>
+                    <a href="#" class="text-gray-500 hover:text-fuchsia-700 text-sm">Maishiy texnika</a>
+                    <a href="#" class="text-gray-500 hover:text-fuchsia-700 text-sm">Kiyim</a>
+                    <a href="#" class="text-gray-500 hover:text-fuchsia-700 text-sm">Poyabzallar</a>
+                    <a href="#" class="text-gray-500 hover:text-fuchsia-700 text-sm">Accessories</a>
+                    <a href="#" class="text-gray-500 hover:text-fuchsia-700 text-sm">Go‘zallik va parvarish</a>
+                    <a href="#" class="text-gray-500 hover:text-fuchsia-700 text-sm">Salomatlik</a>
+                    <div class="relative flex items-center"> </div>
+                    <!-- "yana" dropdown: appears on click, with close (X) button -->
+                    <div class="relative flex items-center"></div>
+                    <button id="moreBtn" class="text-gray-500 hover:text-fuchsia-700 text-base focus:outline-none">
+                        yana
+                    </button>
+                    <div id="moreDropdown"
+                        class="absolute left-1/2 top-1/2 mt-2 w-96 bg-white shadow-lg rounded-lg p-4 z-10 hidden transform -translate-x-1/2 -translate-y-1/2">
+                        <div class="flex justify-end">
+                            <button id="closeDropdown"
+                                class="text-gray-400 hover:text-gray-700 text-xl font-bold">&times;</button>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 mt-2 justify-items-center text-center"></div>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Uy-ro‘zg‘or buyumlari</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Qurilish va ta’mirlash</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Avtotovarlar</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Bolalar tovarlari</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Hobbi va ijod</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Sport va hordiq</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Oziq-ovqat mahsulotlari</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Maishiy kimyoviy
+                            moddalar</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Kanselyariya tovarlari</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Hayvonlar uchun tovarlar</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Kitoblar</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Dacha, bog‘ va tomorqa</a>
+                        <a href="#" class="block text-gray-700 hover:text-fuchsia-700 py-1">Reabilitatsiya uchun
+                            mahsulotlar</a>
+                    </div>
+                </div>
+            </div>
+
+            <script>
+                const moreBtn = document.getElementById('moreBtn');
+                const moreDropdown = document.getElementById('moreDropdown');
+                const closeDropdown = document.getElementById('closeDropdown');
+
+                moreBtn.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    moreDropdown.classList.remove('hidden');
+                });
+
+                closeDropdown.addEventListener('click', function () {
+                    moreDropdown.classList.add('hidden');
+                });
+
+                document.addEventListener('click', function (e) {
+                    if (!moreDropdown.contains(e.target) && e.target !== moreBtn) {
+                        moreDropdown.classList.add('hidden');
+                    }
+                });
+            </script>
+
+            </div>
+            </div>
+
+            <div class="slider w-full h-96  flex items-center justify-center">
+                <div class="slider-content w-5/6 h-80 rounded-lg flex items-center justify-center mt-2.5">
+
+                    <div id="default-carousel" class="relative w-full" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-56 overflow-hidden rounded-lg md:h-96">
+                            <!-- Item 1 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d18f9sq7s4fup34aafi0.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d28ammniub3br320vo4g.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d3916gt2llnbileph2vg.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 4 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d39p9552lln52upu6kg0.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 5 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d3f66oa1146soq7cmfd0.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 6 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d3i8ql6f4hvrfnknoukg.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 7 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d3i8v06f4hvrfnknov3g.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 8 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d3i945dpb7f9ut7hvaj0.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 9 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d3i99o0qponsaett9l3g.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 10 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d3ia466f4hvrfnknp6u0.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 11 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/moshina.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 12 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d3i8v06f4hvrfnknov3g.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 13 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d3916gt2llnbileph2vg.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 14 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d28ammniub3br320vo4g.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                            <!-- Item 15 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="./assest/cars/d3i99o0qponsaett9l3g.jpg"
+                                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                                    alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div
+                            class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1"
+                                data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2"
+                                data-carousel-slide-to="1"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3"
+                                data-carousel-slide-to="2"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 4"
+                                data-carousel-slide-to="3"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 5"
+                                data-carousel-slide-to="4"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 6"
+                                data-carousel-slide-to="5"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 7"
+                                data-carousel-slide-to="6"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 8"
+                                data-carousel-slide-to="7"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 9"
+                                data-carousel-slide-to="8"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false"
+                                aria-label="Slide 10" data-carousel-slide-to="9"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false"
+                                aria-label="Slide 11" data-carousel-slide-to="10"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false"
+                                aria-label="Slide 12" data-carousel-slide-to="11"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false"
+                                aria-label="Slide 13" data-carousel-slide-to="12"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false"
+                                aria-label="Slide 14" data-carousel-slide-to="13"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false"
+                                aria-label="Slide 15" data-carousel-slide-to="14"></button>
+                        </div>
+                        <!-- Slider controls -->
+                        <button type="button"
+                            class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                            data-carousel-prev>
+                            <span
+                                class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-4 h-4 text-white dark:text-gray-800 rtl:rotate-180" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="2" d="M5 1 1 5l4 4" />
+                                </svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button"
+                            class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                            data-carousel-next>
+                            <span
+                                class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-4 h-4 text-white dark:text-gray-800 rtl:rotate-180" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="2" d="m1 9 4-4-4-4" />
+                                </svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+
+
+
+                </div>
+            </div>
+
+            <menu class="w-full h-16 bg-white  mt-2.5">
+                <div class="menu-content w-5/6 m-auto flex justify-between items-center text-center gap-1">
+                    <button
+                        class="w-2/6 h-20 flex justify-between items-center text-center px-20  rounded-2xl bg-gray-100">
+                        <img src="https://static.uzum.uz/static/promo_images/6c43b09b-5f55-4a1c-85ac-3a06d46e97e6 "
+                            style="width: 20%;" alt="">
+                        Avtotavarlar
+                    </button>
+
+                    <button
+                        class="w-2/6 h-20 flex justify-between items-center text-center px-20  rounded-2xl bg-gray-100">
+                        <img src="https://static.uzum.uz/static/promo_images/a266cae1-db3a-4b40-a984-cf9220d9b2e8 "
+                            style="width: 20%;" alt="">
+                        Arzon narx kafolati
+                    </button>
+
+                    <button
+                        class="w-2/6 h-20 flex justify-between items-center text-center px-20  rounded-2xl bg-gray-100">
+                        <img src="https://static.uzum.uz/static/promo_images/a64b835e-8bc5-4ada-9f56-aa7f0c96d792 "
+                            style="width: 20%;" alt="">
+                        Zamonaviy bozor
+                    </button>
+
+                    <button
+                        class="w-2/6 h-20 flex justify-between items-center text-center px-20  rounded-2xl bg-gray-100">
+                        <img src="https://static.uzum.uz/static/promo_images/49d522fa-2132-4059-a5fe-82c7e092742a "
+                            style="width: 20%;" alt="">
+                        Hafta sovrinlari
+                    </button>
+
+                </div>
+            </menu>
+        </header>
+
+        <main class="w-full m-auto mt-5 bg-gray-100">
+
+            <div class="main-content w-4/5 grid grid-cols-5 gap-6 mx-auto py-6">
+                <!-- Row 1 -->
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/pc.jpg" alt="L'Oreal Paris shampuni" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">51 291</div>
+                    <div class="text-yellow-500 text-xs mb-1">45 306 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">L'Oreal Paris shampuni qattiq zararlangan sochlar uchun"Elseve, qora uzumli", keratin bilan, 400 ml
+                    </div>
+                    <div class="text-xs text-gray-500 mb-2">4.9 (795 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/pc.jpg" alt="L'Oreal Paris Hyaluron Expert SPF20"
+                            class="h-32 object-contain" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">85 491</div>
+                    <div class="text-yellow-500 text-xs mb-1">67 728 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Yuz uchun krem L'Oreal Paris Hyaluron Expert SPF20,
+                        kunduzgi, 50 ml</div>
+                    <div class="text-xs text-gray-500 mb-2">4.9 (956 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="NIVEA Care yuz uchun krem" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-pink-500 mb-1">Arzon narx kafolati</div>
+                    <div class="font-semibold text-lg mb-1">46 791</div>
+                    <div class="text-yellow-500 text-xs mb-1">39 160 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">NIVEA Care yuz uchun krem, silliq yog'i bilan, 100 ml</div>
+                    <div class="text-xs text-gray-500 mb-2">4.9 (749 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Fairy Loyson idish yuvish vositasi"
+                            class="h-32 object-contain" style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">38 630</div>
+                    <div class="text-yellow-500 text-xs mb-1">2 974 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Idish yuvish vositasi Fairy Loyson, Aloe Vera va limon
+                        xushbo'yli, 750 ml</div>
+                    <div class="text-xs text-gray-500 mb-2">4.9 (2163 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Head&Shoulders shampun" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">53 991</div>
+                    <div class="text-yellow-500 text-xs mb-1">58 089 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Head&Shoulders, qattiq qoqaga qarshi shampun va soch uchun
+                        balzam, 400 ml</div>
+                    <div class="text-xs text-gray-500 mb-2">4.9 (6222 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <!-- Row 2 -->
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Pantene shampuni" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">41 200</div>
+                    <div class="text-yellow-500 text-xs mb-1">35 000 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Pantene shampuni, sochlarni mustahkamlovchi, 400 ml</div>
+                    <div class="text-xs text-gray-500 mb-2">4.8 (888 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Dove sovuni" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">62 500</div>
+                    <div class="text-yellow-500 text-xs mb-1">50 000 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Dove sovuni, namlovchi, 100 g, 4 dona</div>
+                    <div class="text-xs text-gray-500 mb-2">4.9 (1088 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Colgate tish pastasi" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-pink-500 mb-1">Arzon narx kafolati</div>
+                    <div class="font-semibold text-lg mb-1">29 900</div>
+                    <div class="text-yellow-500 text-xs mb-1">25 000 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Colgate tish pastasi, maxsus himoya, 100 ml</div>
+                    <div class="text-xs text-gray-500 mb-2">4.8 (527 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Palmolive sovuni" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">55 000</div>
+                    <div class="text-yellow-500 text-xs mb-1">45 000 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Palmolive sovuni, tabiiy yog'lar bilan, 90 g, 4 dona</div>
+                    <div class="text-xs text-gray-500 mb-2">4.9 (1012 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Rexona dezodoranti" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">60 000</div>
+                    <div class="text-yellow-500 text-xs mb-1">50 000 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Rexona dezodoranti, ayollar uchun, 150 ml</div>
+                    <div class="text-xs text-gray-500 mb-2">4.9 (1203 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <!-- Row 3 -->
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Gillette ustara" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">35 000</div>
+                    <div class="text-yellow-500 text-xs mb-1">30 000 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Gillette ustara, erkaklar uchun, 1 dona</div>
+                    <div class="text-xs text-gray-500 mb-2">4.8 (654 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Sensodyne tish pastasi" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">48 000</div>
+                    <div class="text-yellow-500 text-xs mb-1">40 000 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Sensodyne tish pastasi, sezgir tishlar uchun, 75 ml</div>
+                    <div class="text-xs text-gray-500 mb-2">4.9 (789 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Fa dezodoranti" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-pink-500 mb-1">Arzon narx kafolati</div>
+                    <div class="font-semibold text-lg mb-1">27 000</div>
+                    <div class="text-yellow-500 text-xs mb-1">22 000 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Fa dezodoranti, erkaklar uchun, 150 ml</div>
+                    <div class="text-xs text-gray-500 mb-2">4.8 (432 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Nivea dezodoranti" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">39 000</div>
+                    <div class="text-yellow-500 text-xs mb-1">33 000 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Nivea dezodoranti, ayollar uchun, 150 ml</div>
+                    <div class="text-xs text-gray-500 mb-2">4.9 (1021 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+                <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                    <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                        <img src="./assest/cars/rasm.jpg" alt="Clear shampuni" class="h-32 object-contain"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="text-xs text-gray-500 mb-1">Original</div>
+                    <div class="font-semibold text-lg mb-1">44 000</div>
+                    <div class="text-yellow-500 text-xs mb-1">37 000 so'm/oyiga</div>
+                    <div class="text-gray-700 text-xs mb-2">Clear shampuni, soch to'kilishiga qarshi, 400 ml</div>
+                    <div class="text-xs text-gray-500 mb-2">4.9 (1200 sharhlar)</div>
+                    <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+                </div>
+            </div>
+
+        </main>
+        <div class="rasm w-full h-96 mt-5 ">
+            <div class="rasm-content w-4/5 h-full m-auto rounded-lg overflow-hidden  ">
+                <img src="./assest/cars/rrrrr.jpg" alt="" class="hover:scale-102" style="width: 100%; height: 100%; transition:0.2s; ">
+            </div>
+        </div>
+
+        <div class="main-content w-4/5 grid grid-cols-5 gap-6 mx-auto py-6">
+            <!-- Row 1 -->
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="L'Oreal Paris shampuni" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">51 291</div>
+                <div class="text-yellow-500 text-xs mb-1">45 306 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">L'Oreal Paris shampuni qattiq zararlangan sochlar uchun
+                "Elseve, qora uzumli", keratin bilan, 400 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (795 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="L'Oreal Paris Hyaluron Expert SPF20"
+                    class="h-32 object-contain" style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">85 491</div>
+                <div class="text-yellow-500 text-xs mb-1">67 728 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Yuz uchun krem L'Oreal Paris Hyaluron Expert SPF20,
+                kunduzgi, 50 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (956 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="NIVEA Care yuz uchun krem" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-pink-500 mb-1">Arzon narx kafolati</div>
+                <div class="font-semibold text-lg mb-1">46 791</div>
+                <div class="text-yellow-500 text-xs mb-1">39 160 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">NIVEA Care yuz uchun krem, silliq yog'i bilan, 100 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (749 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Fairy Loyson idish yuvish vositasi"
+                    class="h-32 object-contain" style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">38 630</div>
+                <div class="text-yellow-500 text-xs mb-1">2 974 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Idish yuvish vositasi Fairy Loyson, Aloe Vera va limon
+                xushbo'yli, 750 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (2163 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Head&Shoulders shampun" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">53 991</div>
+                <div class="text-yellow-500 text-xs mb-1">58 089 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Head&Shoulders, qattiq qoqaga qarshi shampun va soch uchun
+                balzam, 400 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (6222 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <!-- Row 2 -->
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Pantene shampuni" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">41 200</div>
+                <div class="text-yellow-500 text-xs mb-1">35 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Pantene shampuni, sochlarni mustahkamlovchi, 400 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.8 (888 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Dove sovuni" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">62 500</div>
+                <div class="text-yellow-500 text-xs mb-1">50 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Dove sovuni, namlovchi, 100 g, 4 dona</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (1088 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Colgate tish pastasi" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-pink-500 mb-1">Arzon narx kafolati</div>
+                <div class="font-semibold text-lg mb-1">29 900</div>
+                <div class="text-yellow-500 text-xs mb-1">25 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Colgate tish pastasi, maxsus himoya, 100 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.8 (527 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Palmolive sovuni" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">55 000</div>
+                <div class="text-yellow-500 text-xs mb-1">45 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Palmolive sovuni, tabiiy yog'lar bilan, 90 g, 4 dona</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (1012 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Rexona dezodoranti" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">60 000</div>
+                <div class="text-yellow-500 text-xs mb-1">50 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Rexona dezodoranti, ayollar uchun, 150 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (1203 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <!-- Row 3 -->
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Gillette ustara" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">35 000</div>
+                <div class="text-yellow-500 text-xs mb-1">30 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Gillette ustara, erkaklar uchun, 1 dona</div>
+                <div class="text-xs text-gray-500 mb-2">4.8 (654 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Sensodyne tish pastasi" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">48 000</div>
+                <div class="text-yellow-500 text-xs mb-1">40 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Sensodyne tish pastasi, sezgir tishlar uchun, 75 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (789 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Fa dezodoranti" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-pink-500 mb-1">Arzon narx kafolati</div>
+                <div class="font-semibold text-lg mb-1">27 000</div>
+                <div class="text-yellow-500 text-xs mb-1">22 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Fa dezodoranti, erkaklar uchun, 150 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.8 (432 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Nivea dezodoranti" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">39 000</div>
+                <div class="text-yellow-500 text-xs mb-1">33 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Nivea dezodoranti, ayollar uchun, 150 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (1021 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/rasm.jpg" alt="Clear shampuni" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">44 000</div>
+                <div class="text-yellow-500 text-xs mb-1">37 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Clear shampuni, soch to'kilishiga qarshi, 400 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (1200 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+        </div>
+
+        <div class="rasm w-full h-96 mt-5 ">
+            <div class="rasm-content w-4/5 h-full m-auto rounded-lg overflow-hidden  ">
+                <img src="./assest/cars/aaa.jpg" alt="" class="hover:scale-102" style="width: 100%; height: 100%; transition:0.2s; ">
+            </div>
+        </div>
+
+        <div class="main-content w-4/5 grid grid-cols-5 gap-6 mx-auto py-6">
+            <!-- Row 1 -->
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="L'Oreal Paris shampuni" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">51 291</div>
+                <div class="text-yellow-500 text-xs mb-1">45 306 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">L'Oreal Paris shampuni qattiq zararlangan sochlar uchun
+                "Elseve, qora uzumli", keratin bilan, 400 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (795 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="L'Oreal Paris Hyaluron Expert SPF20"
+                    class="h-32 object-contain" style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">85 491</div>
+                <div class="text-yellow-500 text-xs mb-1">67 728 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Yuz uchun krem L'Oreal Paris Hyaluron Expert SPF20,
+                kunduzgi, 50 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (956 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="NIVEA Care yuz uchun krem" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-pink-500 mb-1">Arzon narx kafolati</div>
+                <div class="font-semibold text-lg mb-1">46 791</div>
+                <div class="text-yellow-500 text-xs mb-1">39 160 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">NIVEA Care yuz uchun krem, silliq yog'i bilan, 100 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (749 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Fairy Loyson idish yuvish vositasi"
+                    class="h-32 object-contain" style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">38 630</div>
+                <div class="text-yellow-500 text-xs mb-1">2 974 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Idish yuvish vositasi Fairy Loyson, Aloe Vera va limon
+                xushbo'yli, 750 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (2163 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Head&Shoulders shampun" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">53 991</div>
+                <div class="text-yellow-500 text-xs mb-1">58 089 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Head&Shoulders, qattiq qoqaga qarshi shampun va soch uchun
+                balzam, 400 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (6222 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <!-- Row 2 -->
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Pantene shampuni" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">41 200</div>
+                <div class="text-yellow-500 text-xs mb-1">35 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Pantene shampuni, sochlarni mustahkamlovchi, 400 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.8 (888 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Dove sovuni" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">62 500</div>
+                <div class="text-yellow-500 text-xs mb-1">50 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Dove sovuni, namlovchi, 100 g, 4 dona</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (1088 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Colgate tish pastasi" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-pink-500 mb-1">Arzon narx kafolati</div>
+                <div class="font-semibold text-lg mb-1">29 900</div>
+                <div class="text-yellow-500 text-xs mb-1">25 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Colgate tish pastasi, maxsus himoya, 100 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.8 (527 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Palmolive sovuni" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">55 000</div>
+                <div class="text-yellow-500 text-xs mb-1">45 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Palmolive sovuni, tabiiy yog'lar bilan, 90 g, 4 dona</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (1012 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Rexona dezodoranti" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">60 000</div>
+                <div class="text-yellow-500 text-xs mb-1">50 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Rexona dezodoranti, ayollar uchun, 150 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (1203 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <!-- Row 3 -->
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Gillette ustara" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">35 000</div>
+                <div class="text-yellow-500 text-xs mb-1">30 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Gillette ustara, erkaklar uchun, 1 dona</div>
+                <div class="text-xs text-gray-500 mb-2">4.8 (654 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Sensodyne tish pastasi" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">48 000</div>
+                <div class="text-yellow-500 text-xs mb-1">40 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Sensodyne tish pastasi, sezgir tishlar uchun, 75 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (789 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Fa dezodoranti" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-pink-500 mb-1">Arzon narx kafolati</div>
+                <div class="font-semibold text-lg mb-1">27 000</div>
+                <div class="text-yellow-500 text-xs mb-1">22 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Fa dezodoranti, erkaklar uchun, 150 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.8 (432 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Nivea dezodoranti" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">39 000</div>
+                <div class="text-yellow-500 text-xs mb-1">33 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Nivea dezodoranti, ayollar uchun, 150 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (1021 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+            <div class="bg-white rounded-lg shadow p-3 flex flex-col">
+                <div class="h-40 bg-gray-100 rounded mb-2 flex items-center justify-center">
+                <img src="./assest/cars/pc.jpg" alt="Clear shampuni" class="h-32 object-contain"
+                    style="width: 100%; height: 100%;">
+                </div>
+                <div class="text-xs text-gray-500 mb-1">Original</div>
+                <div class="font-semibold text-lg mb-1">44 000</div>
+                <div class="text-yellow-500 text-xs mb-1">37 000 so'm/oyiga</div>
+                <div class="text-gray-700 text-xs mb-2">Clear shampuni, soch to'kilishiga qarshi, 400 ml</div>
+                <div class="text-xs text-gray-500 mb-2">4.9 (1200 sharhlar)</div>
+                <button class="bg-fuchsia-600 text-white rounded py-1 mt-auto">Ertaga</button>
+            </div>
+        </div>
+
+        
+
+        <footer>
+            <div class="footer-content">
+
+                <div class="footer-links w-4/5 m-auto py-6 grid grid-cols-5 gap-6">
+                   
+                    <div>
+                        <h3 class="font-semibold mb-2">biz haqimizda</h3>
+                        <ul class="text-sm text-gray-600">
+                            <li class="mb-1"><a href="#">Biz haqimizda</a></li>
+                            <li class="mb-1"><a href="#">Karyera</a></li>
+                            <li class="mb-1"><a href="#">Press</a></li>
+                            <li class="mb-1"><a href="#">Investorlar</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-2">Foydalanuvchilarga</h3>
+                        <ul class="text-sm text-gray-600">
+                            <li class="mb-1"><a href="#">Biz bilan bog`lanish</a></li>
+                            <li class="mb-1"><a href="#">Tez-tez so'raladigan savollar</a></li>
+                            <li class="mb-1"><a href="#">Savol-javob</li>
+                            <li class="mb-1"><a href="#">Qaytish siyosati</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="font-semibold mb-2">Tadbirkorlarga</h3>
+                        <ul class="text-sm text-gray-600">
+                            <li class="mb-1"><a href="#">Hamkorlik dasturi</a></li>
+                            <li class="mb-1"><a href="#">Yetkazib beruvchilar uchun</a></li>
+                            <li class="mb-1"><a href="#">Sotuvchi kabinetiga Kirish</a></li>
+                            <li class="mb-1"><a href="#">Tadbirkorlar uchun</a></li>
+                        </ul>
+                    </div>
+
+
+                    <div>
+                        
+                        <h3 class="font-semibold mb-2">Ijtimoiy tarmoqlar va Ilovalar</h3>
+                        
+                        <div class="text-sm text-gray-600 flex justify-start items-center gap-4 w-40 m-auto mt-5">
+                            <i class="fa-brands fa-instagram w-20"></i>
+                            <i class="fa-brands fa-telegram w-12 "></i>
+                            <i class="fa-brands fa-facebook w-12"></i>
+                            <i class="fa-brands fa-square-youtube "></i>
+                        </div>
+
+                        <div class="text-sm text-gray-600 w-60 m-auto mt-5 flex justify-start items-center gap-4 ">
+                            <i class="fa-brands fa-apple"></i>
+                            Appstore
+                            <i class="fa-brands fa-google-play"></i>
+                            Google Play
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="font-semibold mb-2">Manzil</h3>
+                        <p class="text-sm text-gray-600">Qo`qon sh., O`zbekistan<br>Tel: +998 33 629 03 38<br>Email: sadasnaridinov@gmail.com</p>
+                    </div>
+
+                </div>    
+
+
+                <div class="footer w-full h-20 bg-gray-800 mt-5 flex items-center justify-between px-20">
+                    <div class="footer-text flex  gap-10">
+                        <p class="text-white text-sm">Maxfiylik Telishuvi</p>
+                        <p class="text-white text-sm">Foydalanuvchi kelishuvi</p>
+                    </div>
+                    <div>
+                        <p class="policy__copyright text-white text-[10px]"> «2025© XK MCHJ «UZUM MARKET». STIR 309376127. Barcha huquqlar himoyalangan» </p>
+                    </div>
+                </div>
+
+                <div id="upArrow" class="up-arrow fixed bottom-30 right-10 hidden opacity-0 transition-opacity duration-300">
+                    <a href="#" id="backToTop" aria-label="Back to top">
+                        <i class="fa-solid fa-circle-up fa-2x"></i>
+                    </a>
+                </div>
+
+                <script>
+                    (function() {
+                        const upArrow = document.getElementById('upArrow');
+                        const backToTop = document.getElementById('backToTop');
+                        const SHOW_AFTER = 200; // pixels scrolled before showing
+
+                        window.addEventListener('scroll', () => {
+                            if (window.scrollY > SHOW_AFTER) {
+                                upArrow.classList.remove('hidden', 'opacity-0');
+                                upArrow.classList.add('opacity-100');
+                            } else {
+                                upArrow.classList.remove('opacity-100');
+                                upArrow.classList.add('opacity-0');
+                                // wait for fade-out before hiding to keep smooth transition
+                                setTimeout(() => upArrow.classList.add('hidden'), 300);
+                            }
+                        });
+
+                        backToTop.addEventListener('click', (e) => {
+                            e.preventDefault();
+                            window.scrollTo({ top: 0, behavior: 'smooth' });
+                        });
+                    })();
+                </script>
+            </div>
+
+        </footer>
+
+        <!-- Flowbite JS for carousel functionality -->
+        <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    </body>
+
+    </html>
